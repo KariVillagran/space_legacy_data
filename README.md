@@ -1,3 +1,8 @@
+> **📚 Teaching Material — Duoc UC (Archived)**  
+> Synthetic datasets designed by **Ana Villagrán Ibarra** for university batch-processing labs. Kept public and archived.
+
+---
+
 # Proyecto de Datos Legacy de la Agencia Espacial Universal (AEU)
 
 Este proyecto proporciona los datos necesarios para un desafío de migración y modernización de procesos batch, enfocado en la transformación de sistemas legacy de la Agencia Espacial Universal (AEU). Los datos están organizados en archivos CSV que representan distintos informes y operaciones del sistema legacy actual.
